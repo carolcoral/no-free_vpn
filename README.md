@@ -1,5 +1,8 @@
 ﻿<h1><p align="center">shadowsocks</p></h1>
 
+ <img width="1297" height="1311" alt="02c109213d2941dab6c648579eee9320" src="https://github.com/user-attachments/assets/ad13a6d7-913c-4e25-8503-153f14ba79b9" />
+
+
 ## Easy to use
 1. 访问官网 >>>>>> [官网](https://portal.shadowsocks.nz/aff.php?aff=31126) 
 2. 注册账号 
