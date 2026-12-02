@@ -40,6 +40,10 @@
 
 ## 公告
 
+**2026年12月01日**
+流量支持结转啦，上个月没用完的流量再也不担心浪费了
+<img width="1186" height="689" alt="image" src="https://github.com/user-attachments/assets/5677ed84-79ff-4210-8d98-fd155eb36cf2" />
+
 **2026年05月04日**
 客户端出现订阅异常或无法订阅情况，请使用[Clash Verge REV](https://github.com/carolcoral/no-free_vpn/releases/tag/ClashVergeREV)客户端进行订阅（该情况目前出现在windows环境，mac环境我仍然使用的SS客户端无异常）
 
